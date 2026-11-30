@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "puzzles": [
   {
    "id": 1,
@@ -3661,22 +3661,22 @@
     },
     {
      "level": 2,
-     "title": "Üzgün anlamında",
+     "title": "Pide çeşitleri",
      "words": [
-      "HÜZÜNLÜ",
-      "KEDERLİ",
-      "MAHZUN",
-      "KIRGIN"
+      "KIYMALI",
+      "KAŞARLI",
+      "KUŞBAŞILI",
+      "YUMURTALI"
      ]
     },
     {
      "level": 3,
-     "title": "Kızgın anlamında",
+     "title": "Golfte",
      "words": [
-      "ÖFKELİ",
-      "SİNİRLİ",
-      "HİDDETLİ",
-      "ASABİ"
+      "SOPA",
+      "DELİK",
+      "PAR",
+      "BUNKER"
      ]
     },
     {
@@ -4201,22 +4201,22 @@
     },
     {
      "level": 2,
-     "title": "Küçük anlamında",
+     "title": "Takım elbisede",
      "words": [
-      "UFAK",
-      "MİNİK",
-      "MİNİMİNİ",
-      "UFACIK"
+      "CEKET",
+      "PANTOLON",
+      "KRAVAT",
+      "KOL DÜĞMESİ"
      ]
     },
     {
      "level": 3,
-     "title": "Hızlı anlamında",
+     "title": "Boğazlar",
      "words": [
-      "ÇABUK",
-      "SERİ",
-      "SÜRATLİ",
-      "TEZ"
+      "İSTANBUL",
+      "ÇANAKKALE",
+      "CEBELİTARIK",
+      "HÜRMÜZ"
      ]
     },
     {
@@ -5046,12 +5046,12 @@
    "groups": [
     {
      "level": 1,
-     "title": "Yeni anlamında",
+     "title": "Hamur işleri",
      "words": [
-      "TAZE",
-      "GÜNCEL",
-      "ÇAĞDAŞ",
-      "MODERN"
+      "PİŞİ",
+      "GÖZLEME",
+      "AÇMA",
+      "BAZLAMA"
      ]
     },
     {
@@ -5066,12 +5066,12 @@
     },
     {
      "level": 3,
-     "title": "Eski anlamında",
+     "title": "Nota değerleri",
      "words": [
-      "KADİM",
-      "KÖHNE",
-      "ANTİKA",
-      "DEMODE"
+      "BİRLİK",
+      "İKİLİK",
+      "DÖRTLÜK",
+      "SEKİZLİK"
      ]
     },
     {
@@ -5191,22 +5191,22 @@
     },
     {
      "level": 2,
-     "title": "Turunçgiller",
+     "title": "Oto sanayide",
      "words": [
-      "PORTAKAL",
-      "MANDALİNA",
-      "GREYFURT",
-      "BERGAMOT"
+      "KRİKO",
+      "BALATA",
+      "AKÜ",
+      "EGZOZ"
      ]
     },
     {
      "level": 3,
-     "title": "Tropikal meyveler",
+     "title": "Ünlü kanallar",
      "words": [
-      "ANANAS",
-      "MANGO",
-      "PAPAYA",
-      "AVOKADO"
+      "SÜVEYŞ",
+      "PANAMA",
+      "KORİNT",
+      "MANŞ"
      ]
     },
     {
@@ -5371,12 +5371,12 @@
     },
     {
      "level": 2,
-     "title": "Kahve servisinde",
+     "title": "Çilingirde",
      "words": [
-      "TELVE",
-      "KÖPÜK",
-      "KULP",
-      "TABAK"
+      "ANAHTAR",
+      "KİLİT",
+      "MAYMUNCUK",
+      "ÇELİK KAPI"
      ]
     },
     {
@@ -5391,12 +5391,12 @@
     },
     {
      "level": 4,
-     "title": "Fransız tatlıları",
+     "title": "___ çiçeği",
      "words": [
-      "EKLER",
-      "PROFİTEROL",
-      "SUFLE",
-      "KREM BRÜLE"
+      "BUZ",
+      "KIR",
+      "PAMUK",
+      "KÂĞIT"
      ]
     }
    ]
@@ -5461,22 +5461,22 @@
     },
     {
      "level": 2,
-     "title": "Ege illeri",
+     "title": "Karne gününde",
      "words": [
-      "AYDIN",
-      "MUĞLA",
-      "MANİSA",
-      "UŞAK"
+      "TAKDİR",
+      "TEŞEKKÜR",
+      "DEVAMSIZLIK",
+      "ORTALAMA"
      ]
     },
     {
      "level": 3,
-     "title": "Akdeniz illeri",
+     "title": "Roman kahramanları",
      "words": [
-      "MERSİN",
-      "HATAY",
-      "ISPARTA",
-      "BURDUR"
+      "İNCE MEMED",
+      "ÇALIKUŞU",
+      "DON KİŞOT",
+      "ROBİNSON"
      ]
     },
     {
@@ -5641,22 +5641,22 @@
     },
     {
      "level": 2,
-     "title": "İtalya'yı çağrıştırır",
+     "title": "Hastane bölümleri",
      "words": [
-      "GONDOL",
-      "VESPA",
-      "KOLEZYUM",
-      "PİSA"
+      "ACİL",
+      "YOĞUN BAKIM",
+      "POLİKLİNİK",
+      "AMELİYATHANE"
      ]
     },
     {
      "level": 3,
-     "title": "Meksika'yı çağrıştırır",
+     "title": "Gölge oyununda",
      "words": [
-      "SOMBRERO",
-      "MARİAÇİ",
-      "PİNYATA",
-      "KAKTÜS"
+      "KARAGÖZ",
+      "HACİVAT",
+      "ZENNE",
+      "BEBERUHİ"
      ]
     },
     {
@@ -5821,22 +5821,22 @@
     },
     {
      "level": 2,
-     "title": "Okyanus canlıları",
+     "title": "Uçurtmada",
      "words": [
-      "BALİNA",
-      "ORKA",
-      "MÜREN",
-      "VATOZ"
+      "KUYRUK",
+      "İP",
+      "KAMIŞ",
+      "MAKARA"
      ]
     },
     {
      "level": 3,
-     "title": "Kutup hayvanları",
+     "title": "___ ustası",
      "words": [
-      "FOK",
-      "PENGUEN",
-      "REN GEYİĞİ",
-      "MORS"
+      "PİDE",
+      "SÖZ",
+      "İNŞAAT",
+      "DÖNER"
      ]
     },
     {
@@ -6001,22 +6001,22 @@
     },
     {
      "level": 2,
-     "title": "Havalimanında",
+     "title": "Bursa'yı çağrıştırır",
      "words": [
-      "APRON",
-      "PASAPORT",
-      "PİST",
-      "GÜMRÜK"
+      "İSKENDER",
+      "ULUDAĞ",
+      "İPEK",
+      "CUMALIKIZIK"
      ]
     },
     {
      "level": 3,
-     "title": "Limanda",
+     "title": "Orkestrada",
      "words": [
-      "İSKELE",
-      "RIHTIM",
-      "VİNÇ",
-      "KONTEYNER"
+      "ŞEF",
+      "BATON",
+      "PARTİSYON",
+      "PODYUM"
      ]
     },
     {
@@ -6361,22 +6361,22 @@
     },
     {
      "level": 2,
-     "title": "___ ışığı",
+     "title": "Bilgisayar oyunlarında",
      "words": [
-      "GÜN",
-      "AY",
-      "YILDIZ",
-      "LAZER"
+      "SEVİYE",
+      "SKOR",
+      "KAYIT",
+      "KARAKTER"
      ]
     },
     {
      "level": 3,
-     "title": "___ bilgisi",
+     "title": "Hatay'ı çağrıştırır",
      "words": [
-      "FEN",
-      "YURT",
-      "DİL",
-      "HAYAT"
+      "KÜNEFE",
+      "HUMUS",
+      "TEPSİ KEBABI",
+      "ASİ"
      ]
     },
     {
@@ -6451,22 +6451,22 @@
     },
     {
      "level": 2,
-     "title": "Mitolojik yaratıklar",
+     "title": "Sınav salonunda",
      "words": [
-      "EJDERHA",
-      "MEDUSA",
-      "TEPEGÖZ",
-      "PEGASUS"
+      "GÖZETMEN",
+      "OPTİK FORM",
+      "KURŞUN KALEM",
+      "KİMLİK"
      ]
     },
     {
      "level": 3,
-     "title": "Truva Savaşı'nda",
+     "title": "Yeşilçam filmleri",
      "words": [
-      "AŞİL",
-      "HEKTOR",
-      "HELENA",
-      "ODİSSEUS"
+      "SELVİ BOYLUM",
+      "TOSUN PAŞA",
+      "GÜLEN GÖZLER",
+      "KİBAR FEYZO"
      ]
     },
     {
@@ -6676,12 +6676,12 @@
     },
     {
      "level": 2,
-     "title": "Halk şiiri türleri",
+     "title": "Besinlerde bulunur",
      "words": [
-      "MANİ",
-      "KOŞMA",
-      "SEMAİ",
-      "VARSAĞI"
+      "LİF",
+      "PROTEİN",
+      "VİTAMİN",
+      "MİNERAL"
      ]
     },
     {
@@ -6696,12 +6696,12 @@
     },
     {
      "level": 4,
-     "title": "Divan şiiri türleri",
+     "title": "___ anahtarı",
      "words": [
-      "KASİDE",
-      "RUBAİ",
-      "MESNEVİ",
-      "GAZEL"
+      "SOL",
+      "KONTAK",
+      "İNGİLİZ",
+      "KAPI"
      ]
     }
    ]
@@ -7161,6 +7161,16 @@
    "groups": [
     {
      "level": 1,
+     "title": "Sarı renkte olur",
+     "words": [
+      "LİMON",
+      "MUZ",
+      "CİVCİV",
+      "MISIR"
+     ]
+    },
+    {
+     "level": 2,
      "title": "___ vermek",
      "words": [
       "KARAR",
@@ -7170,23 +7180,13 @@
      ]
     },
     {
-     "level": 2,
-     "title": "___ atmak",
-     "words": [
-      "TUR",
-      "ADIM",
-      "TEMEL",
-      "ÇENTİK"
-     ]
-    },
-    {
      "level": 3,
-     "title": "___ dökmek",
+     "title": "Bulut türleri",
      "words": [
-      "TER",
-      "DİL",
-      "KURŞUN",
-      "YAPRAK"
+      "KÜMÜLÜS",
+      "SİRRUS",
+      "STRATUS",
+      "NİMBUS"
      ]
     },
     {
@@ -7296,12 +7296,12 @@
    "groups": [
     {
      "level": 1,
-     "title": "Afrika'nın büyük beşlisinden",
+     "title": "Yatakta bulunur",
      "words": [
-      "ASLAN",
-      "FİL",
-      "BUFALO",
-      "GERGEDAN"
+      "YORGAN",
+      "ÇARŞAF",
+      "NEVRESİM",
+      "PİKE"
      ]
     },
     {
@@ -7316,22 +7316,22 @@
     },
     {
      "level": 3,
-     "title": "Avustralya hayvanları",
-     "words": [
-      "KANGURU",
-      "KOALA",
-      "VOMBAT",
-      "DİNGO"
-     ]
-    },
-    {
-     "level": 4,
      "title": "Benekli kediler",
      "words": [
       "LEOPAR",
       "ÇİTA",
       "JAGUAR",
       "VAŞAK"
+     ]
+    },
+    {
+     "level": 4,
+     "title": "İçinde bir ağaç saklı",
+     "words": [
+      "ÇAMUR",
+      "FINDIKKIRAN",
+      "KAVAKLIDERE",
+      "SÖĞÜTLÜÇEŞME"
      ]
     }
    ]
@@ -7611,22 +7611,22 @@
    "groups": [
     {
      "level": 1,
-     "title": "Ünlü şelaleler",
+     "title": "Yazlık giyim",
      "words": [
-      "NİAGARA",
-      "VİKTORYA",
-      "İGUAZU",
-      "ANGEL"
+      "SANDALET",
+      "ATLET",
+      "PAREO",
+      "HASIR ŞAPKA"
      ]
     },
     {
      "level": 2,
-     "title": "Ünlü dağlar",
+     "title": "Trabzon'u çağrıştırır",
      "words": [
-      "EVEREST",
-      "ELBRUS",
-      "FUJİ",
-      "OLİMPOS"
+      "SÜMELA",
+      "UZUNGÖL",
+      "HAMSİ",
+      "KEMENÇE"
      ]
     },
     {
@@ -7666,22 +7666,22 @@
     },
     {
      "level": 2,
-     "title": "Bilimsel yöntem",
+     "title": "___ turşusu",
      "words": [
-      "HİPOTEZ",
-      "DENEY",
-      "GÖZLEM",
-      "VERİ"
+      "LAHANA",
+      "ACUR",
+      "PANCAR",
+      "SARIMSAK"
      ]
     },
     {
      "level": 3,
-     "title": "Laboratuvarda",
+     "title": "___ yarışı",
      "words": [
-      "PİPET",
-      "BEHER",
-      "BÜRET",
-      "ERLENMAYER"
+      "AT",
+      "ÇUVAL",
+      "SİLAHLANMA",
+      "KAYIK"
      ]
     },
     {
@@ -7801,12 +7801,12 @@
     },
     {
      "level": 2,
-     "title": "Yük taşıtları",
+     "title": "Ressam atölyesinde",
      "words": [
-      "TIR",
-      "KAMYON",
-      "FORKLİFT",
-      "VAGON"
+      "ŞÖVALE",
+      "PALET",
+      "TUVAL",
+      "FIRÇA"
      ]
     },
     {
@@ -7821,12 +7821,12 @@
     },
     {
      "level": 4,
-     "title": "Raylı ulaşım",
+     "title": "___ kapısı",
      "words": [
-      "TRAMVAY",
-      "FÜNİKÜLER",
-      "BANLİYÖ",
-      "MARMARAY"
+      "BAHÇE",
+      "GARAJ",
+      "CENNET",
+      "BİNİŞ"
      ]
     }
    ]
@@ -7836,22 +7836,22 @@
    "groups": [
     {
      "level": 1,
-     "title": "Korku anlamında",
+     "title": "Hediyelik eşyacıda",
      "words": [
-      "DEHŞET",
-      "YILGI",
-      "PANİK",
-      "ÜRPERTİ"
+      "MAGNET",
+      "ANAHTARLIK",
+      "TİŞÖRT",
+      "BEZ ÇANTA"
      ]
     },
     {
      "level": 2,
-     "title": "Şaşkınlık anlamında",
+     "title": "Camdan yapılır",
      "words": [
-      "HAYRET",
-      "AFALLAMA",
-      "ŞOK",
-      "SERSEMLİK"
+      "AYNA",
+      "BARDAK",
+      "ŞİŞE",
+      "VAZO"
      ]
     },
     {
@@ -8026,22 +8026,22 @@
     },
     {
      "level": 2,
-     "title": "Gökyüzünü izlemek için",
+     "title": "Deriden yapılır",
      "words": [
-      "TELESKOP",
-      "DÜRBÜN",
-      "RASATHANE",
-      "USTURLAP"
+      "KEMER",
+      "CÜZDAN",
+      "MONT",
+      "ELDİVEN"
      ]
     },
     {
      "level": 3,
-     "title": "Küçük gök cisimleri",
+     "title": "Ünlü köprüler",
      "words": [
-      "METEOR",
-      "ASTEROİT",
-      "GÖKTAŞI",
-      "METEORİT"
+      "GALATA",
+      "MOSTAR",
+      "GOLDEN GATE",
+      "RİALTO"
      ]
     },
     {
@@ -8241,12 +8241,12 @@
    "groups": [
     {
      "level": 1,
-     "title": "Elle algılanır",
+     "title": "Faturası gelir",
      "words": [
-      "PÜRÜZLÜ",
-      "KAYGAN",
-      "YUMUŞAK",
-      "SERT"
+      "ELEKTRİK",
+      "SU",
+      "DOĞAL GAZ",
+      "İNTERNET"
      ]
     },
     {
@@ -8271,12 +8271,12 @@
     },
     {
      "level": 4,
-     "title": "Gözle algılanır",
+     "title": "___ adamı",
      "words": [
-      "PARILTI",
-      "IŞILTI",
-      "PIRILTI",
-      "YALDIZ"
+      "İŞ",
+      "BİLİM",
+      "DEVLET",
+      "MAĞARA"
      ]
     }
    ]
